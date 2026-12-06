@@ -1,11 +1,14 @@
 {
-  "timestamp": "2026-11-29T09:41:53.086418",
-  "total": 156,
-  "valid": 155,
-  "invalid": 1,
+  "timestamp": "2026-12-06T09:43:40.533116",
+  "total": 155,
+  "valid": 151,
+  "invalid": 4,
   "sample": null,
   "timeout": 10,
   "errors": {
-    "http://novel.tingroom.com/wap/index.php": "HTTP 502"
+    "https://minipapi.sfacg.com": "HTTP 404",
+    "https://mm.xyuzhaiwu.xyz#🎃": "超时",
+    "https://m.po18xs.com/": "超时",
+    "https://m.iyouman.com#♤Haxc": "超时"
   }
 }
