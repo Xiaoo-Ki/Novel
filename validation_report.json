@@ -1,17 +1,9 @@
 {
-  "timestamp": "2026-12-13T15:18:55.507165",
-  "total": 151,
+  "timestamp": "2026-12-20T07:26:47.386093",
+  "total": 144,
   "valid": 144,
-  "invalid": 7,
+  "invalid": 0,
   "sample": null,
   "timeout": 10,
-  "errors": {
-    "https://sto55.com": "HTTP 403",
-    "https://www.ciweimao.com": "Cannot connect to host www.ciweimao.com:443 ssl:de",
-    "https://wap.ciweimao.com/": "Cannot connect to host wap.ciweimao.com:443 ssl:de",
-    "https://xbookcn.org#🎃": "HTTP 403",
-    "http://m.jmshuwu.net": "HTTP 502",
-    "http://www.16kbook.net": "Server disconnected",
-    "https://www.mianfeixiaoshuoyueduwang.com/": "超时"
-  }
+  "errors": {}
 }
